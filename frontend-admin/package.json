@@ -1,0 +1,11 @@
+{
+  "name": "taphoa-frontend-admin",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node ../frontend/node_modules/vite/bin/vite.js",
+    "build": "node ../frontend/node_modules/vite/bin/vite.js build",
+    "preview": "node ../frontend/node_modules/vite/bin/vite.js preview"
+  }
+}

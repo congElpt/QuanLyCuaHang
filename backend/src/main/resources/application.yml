@@ -1,0 +1,6 @@
+payment:
+  webhook-secret: ${PAYMENT_WEBHOOK_SECRET:}
+  vietqr:
+    bank-id: ${VQR_BANK_ID:}
+    account-no: ${VQR_ACCOUNT_NO:}
+    account-name: ${VQR_ACCOUNT_NAME:}

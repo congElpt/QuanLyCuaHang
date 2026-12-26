@@ -1,0 +1,22 @@
+backend/target/
+frontend/node_modules/
+frontend/dist/
+*.iml
+.idea/
+.env
+*.log
+.DS_Store
+
+frontend-pos/dist/
+frontend-admin/dist/
+frontend-pos/node_modules/
+frontend-admin/node_modules/
+
+# Local credentials and machine settings
+backend/src/main/resources/application-local.properties
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
